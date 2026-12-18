@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://dmnyhlhgghh8q"]
+
+[ext_resource type="Script" uid="uid://bkldsr5o6wxcl" path="res://scenes/game_objects/collectible.gd" id="1_s87ot"]
+[ext_resource type="Texture2D" uid="uid://mue5up4pqkrm" path="res://assets/game_elements/Melon.png" id="2_6g5s5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xl8dw"]
+radius = 13.038404
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1pg6c"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_61c27"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ga2k0"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6gns2"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rapul"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mh687"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ma10x"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fuck5"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_72l5o"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_udoxq"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_naap0"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sgba0"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(352, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0el1t"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(384, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lwfng"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(416, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tqyxe"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(448, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nwtsk"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(480, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jm245"]
+atlas = ExtResource("2_6g5s5")
+region = Rect2(512, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8uldh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1pg6c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_61c27")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ga2k0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6gns2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rapul")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mh687")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ma10x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fuck5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_72l5o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_udoxq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_naap0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sgba0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0el1t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lwfng")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tqyxe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nwtsk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jm245")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
+[node name="Area2D" type="Area2D" unique_id=1217704123]
+script = ExtResource("1_s87ot")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=88345081]
+shape = SubResource("CircleShape2D_xl8dw")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1326504088]
+texture_filter = 1
+scale = Vector2(1.6562501, 1.34375)
+sprite_frames = SubResource("SpriteFrames_8uldh")
+autoplay = "default"
+frame_progress = 0.3754434
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
