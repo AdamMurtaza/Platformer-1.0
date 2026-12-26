@@ -5,18 +5,18 @@ This is my first Godot game, a basic multi-level plaformer game, credits to COCO
 I have used Godot 4.0 for the game engine, Gd-script for my game scripts and Pixel Adventures by Pixel Frog for game assets.
 
 Key Nodes Used:
-  Collision Shape 2D
-  Character Body 2D
-  Tile-Map
-  Animated Sprite 2D
+  Collision Shape 2D,
+  Character Body 2D,
+  Tile-Map,
+  Animated Sprite 2D.
 
-Features
- Running and jumping
- Double jump
- Wall jump
- Hit reaction
- Animated pixel-art character
- Tile-based levels
+Features:
+ Running and jumping,
+ Double jump,
+ Wall jump,
+ Hit reaction,
+ Animated pixel-art character,
+ Tile-based levels.
 
 Controls
   You can use A and D Keys OR Right and Left Arrow Keys to control player movement and press space for jump.
