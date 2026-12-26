@@ -21,3 +21,9 @@ Features
 Controls
   You can use A and D Keys OR Right and Left Arrow Keys to control player movement and press space for jump.
   Collect as many points as you can and the level finishes when you reach the Trophy placed at the end of the level map.
+
+  <img width="1440" height="900" alt="Screenshot 2026-12-18 at 1 56 17 PM" src="https://github.com/user-attachments/assets/516d7cde-4aa3-4762-a051-0b7c42baacfe" />
+<img width="1440" height="900" alt="Screenshot 2026-12-18 at 1 56 11 PM" src="https://github.com/user-attachments/assets/cc63db49-8262-4e77-9ac7-81980ee2046b" />
+<img width="1440" height="900" alt="Screenshot 2026-12-18 at 1 55 50 PM" src="https://github.com/user-attachments/assets/0ecefe21-02c1-4971-ab6d-63c92e7a39bd" />
+<img width="1440" height="900" alt="Screenshot 2026-12-18 at 1 55 36 PM" src="https://github.com/user-attachments/assets/add514ba-9e01-410c-a767-cb90c5fdbd2e" />
+
