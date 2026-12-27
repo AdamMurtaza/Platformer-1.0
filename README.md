@@ -23,7 +23,7 @@ Features:
   The tutorials didn't teach how to customize Panel nodes, so I explored their style features in depth on my own and used them to design   parts of my game's interface.
   I customized the panels on the main menu to give the game's first screen its own look.
   I also styled the pause screen, so it has a more personal design when the player stops the game.
-  I customized the panels that show the player's points and hearts, making this information part of the game's visual design.
+  I customized the panels that show the player's points and hearts, making this information part of the game's visual design by making their background transparent.
   The points display matches the theme of the level the player is on, which helps the interface blend in with each level.
   I spent a lot of time making the level map longer than the one in the tutorial and more interesting to play through.
   I made my character only one block wide so it can make better use of the map area, allowing the player to explore much more.
